@@ -1125,7 +1125,7 @@ header{
     .icon-acti { gap: 8px; }
     .icon-item img { width: 35px; height: 35px; }
     .icon-label { bottom: -30px; font-size: 0.8rem; padding: 5px 8px; }
-    .info_propos{flex-direction: column; align-items: center; gap: 24px;}
+    .info_propos{flex-direction: column; align-items: center; padding: 0;}
     .texte{order: 3; min-width: 90%; }
     .info{order: 2;  min-width: 90%; height: auto; min-height: 280px;}
     .cta-abonnements{order: 1; min-width: 90%;}
@@ -1135,4 +1135,18 @@ header{
     .abonnement-card { width: 100%; height: 100%; }
     .calque_abo p{ font-size: 4.2rem; padding: 0 6px;}
     .container-eqwidth p a{ font-size: 1rem; padding: 8px; }
+}
+@media (max-width: 400px) {
+    .calque_abo p{ font-size: 3.2rem; padding: 0 6px;}
+    .texte{width: 90%;}
+    .info{width: 90%;}
+    .cta-abonnements{width: 90%;}
+}
+@media (max-width: 400px) {
+    .container-eqwidth p a{ font-size: 0.9rem; padding: 6px;}
+}
+
+.slider, .slides {
+  touch-action: pan-y; /* permet le scroll vertical, mais garde le drag horizontal */
+  user-select: none;
 }
